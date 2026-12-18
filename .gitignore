@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Downloaded CIFAR-10 dataset
+cifar_data/
+
+# Generated files
+*.log
+.DS_Store
+Thumbs.db
